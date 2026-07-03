@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Notes App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <header>
+      <div>
+        <h1>Smart Notes</h1>
+        <p>Create, search, pin and save your notes locally.</p>
+      </div>
+      <button id="themeBtn">🌙</button>
+    </header>
+
+    <section class="note-form">
+      <input type="text" id="noteTitle" placeholder="Note title..." />
+      <textarea id="noteText" placeholder="Write something important..."></textarea>
+      <button onclick="addNote()">+ Add Note</button>
+    </section>
+
+    <input type="text" id="searchInput" placeholder="Search notes..." onkeyup="searchNotes()" />
+
+    <div id="notesContainer"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
